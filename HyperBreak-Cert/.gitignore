@@ -1,0 +1,8 @@
+*
+!.gitignore
+!AGENTS.md
+!README.md
+!LICENSE
+!AwesomeHyper.cer
+!SHA256SUMS
+!Test-ReleaseSignature.ps1
