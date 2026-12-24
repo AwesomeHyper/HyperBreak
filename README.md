@@ -86,7 +86,7 @@
 HyperBreak 由 [AwesomeHyper](https://github.com/AwesomeHyper) 团队设计与开发：
 
 - [Higanoneko](https://github.com/Higanoneko) — Framework / UI / UX
-- [Aoki-Shinshi](https://github.com/Aoki-Shinshi)、[PianCat](https://github.com/PianCat)、[woshigenm](https://github.com/woshigenm)、[xingranya](https://github.com/xingranya)、[Yunnijian](https://github.com/Yunnijian) — Core Chain Designer
+- [Aoki-Shinshi](https://github.com/Aoki-Shinshi)、[woshigenm](https://github.com/woshigenm)、[xingranya](https://github.com/xingranya)、[Yunnijian](https://github.com/Yunnijian) — Core Chain Designer
 
 感谢 MIUIX、COUI 等开源界面库，以及 Android 安全研究社区提供的工具与灵感。
 

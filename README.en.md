@@ -86,7 +86,7 @@ We welcome bug reports and suggestions on [GitHub Issues](https://github.com/Awe
 HyperBreak is designed and built by the [AwesomeHyper](https://github.com/AwesomeHyper) team:
 
 - [Higanoneko](https://github.com/Higanoneko) — Framework / UI / UX
-- [Aoki-Shinshi](https://github.com/Aoki-Shinshi), [PianCat](https://github.com/PianCat), [woshigenm](https://github.com/woshigenm), [xingranya](https://github.com/xingranya), [Yunnijian](https://github.com/Yunnijian) — Core Chain Designer
+- [Aoki-Shinshi](https://github.com/Aoki-Shinshi), [woshigenm](https://github.com/woshigenm), [xingranya](https://github.com/xingranya), [Yunnijian](https://github.com/Yunnijian) — Core Chain Designer
 
 Thanks to the MIUIX and COUI open-source UI projects and the wider Android security research community.
 
